@@ -1,4 +1,4 @@
-# Data Encoding with Dummy Variables (Python)
+# Categorical Variable Encoding using Pandas & Scikit-learn
 
 A short notebook project that demonstrates how to encode categorical variables using pandas `get_dummies` and scikit-learn `LabelEncoder`. The workflow includes creating dummy variables, merging them with the original dataset, dropping redundant categories, and exporting the final encoded dataset.
 
